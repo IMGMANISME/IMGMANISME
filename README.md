@@ -35,7 +35,7 @@ Outside of research, I build and operate real services: a containerized LINE bot
 
 - **U-Start Program** — Phase 1 funding recipient (nursing assessment platform with China Medical University)
 - **2024 Mobile Application Innovation Contest** — Taiwan Finals finalist
-- **CTBC Bank** — Software development intern, enterprise full-stack (Angular / Spring Boot)
+- **CTBC Bank** — Software development intern, full-stack (Angular / Spring Boot)
 
 ---
 
@@ -59,7 +59,7 @@ Outside of research, I build and operate real services: a containerized LINE bot
 
 - **U-Start 創新創業計畫** — 第一階段補助入選（與中國醫藥大學護理系合作之技術評測平台）
 - **2024 移動應用創新賽** — 台灣區決賽入圍
-- **中國信託** — 軟體開發實習生，企業級全端開發（Angular / Spring Boot）
+- **中國信託** — 軟體開發實習生，全端開發（Angular / Spring Boot）
 
 ---
 
