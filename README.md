@@ -47,7 +47,7 @@ Outside of research, I build and operate real services: a containerized LINE bot
 
 研究之外，我實際開發並營運服務：一個部署於雲端持續運行的容器化 LINE Bot 平台、醫療與社區專案的跨平台行動應用，以及全端網頁系統。日常以 **Claude Code 與 Codex 進行 spec-first 開發**——先定義規格與驗收條件，再交由 Agent 實作，最後逐項審查。
 
-**我在意的事：**系統要可觀測、輸出要可驗證、程式碼要讓下一個工程師讀得懂。
+**我在意的事**：系統要可觀測、輸出要可驗證、程式碼要讓下一個工程師讀得懂。
 
 ### 目前進行中
 
@@ -142,6 +142,7 @@ An end-to-end pipeline that turns CT scans into structured reports: 3D RetinaNet
 `PyTorch` `3D RetinaNet` `MedSAM2` `LoRA` `RAG` `Rule Engine`
 
 > The repository is private for research and IP reasons — I'm happy to walk through the architecture and results.
+>
 > 因研究與智慧財產考量，程式碼未公開；架構與成果歡迎面談交流。
 
 ---
