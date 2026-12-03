@@ -1,7 +1,7 @@
 <img src="assets/header.svg" width="100%" alt="Wayne Chen"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF4FD8&center=true&vCenter=true&width=560&lines=Getting+AI+out+of+the+notebook+and+into+production;LLM+%2F+RAG+%C2%B7+Medical+Imaging+%C2%B7+LINE+Bots;Observable+systems.+Verifiable+output." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF4FD8&center=true&vCenter=true&width=640&lines=From+notebook+to+production;LLM+%2F+RAG+%C2%B7+Medical+Imaging+%C2%B7+LINE+Bots;Observable+systems.+Verifiable+output." alt="Typing SVG"/>
 </p>
 
 <p align="center">
