@@ -6,6 +6,8 @@
 
 <p align="center">
   <a href="mailto:wayne20020620@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/wayne-chun-wei-chen-1518583a8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://x.com/imgmanisme"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Taichung,%20Taiwan-1B3550?style=for-the-badge&logo=googlemaps&logoColor=white"/>
   <img src="https://img.shields.io/badge/M.S.%20CS%20·%20FCU-D97757?style=for-the-badge"/>
 </p>
@@ -23,20 +25,19 @@
 
 ## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/IMGMANISME/g-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=IMGMANISME&repo=g-bot&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/IMGMANISME/foodmider"><img src="https://github-readme-stats.vercel.app/api/pin/?username=IMGMANISME&repo=foodmider&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/IMGMANISME/llm-line-bot-local"><img src="https://github-readme-stats.vercel.app/api/pin/?username=IMGMANISME&repo=llm-line-bot-local&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/IMGMANISME/DeepX_G"><img src="https://github-readme-stats.vercel.app/api/pin/?username=IMGMANISME&repo=DeepX_G&theme=tokyonight&hide_border=true" /></a>
-</p>
+| Project | What it does | Stack |
+|---|---|---|
+| 🤖 [**g-bot**](https://github.com/IMGMANISME/g-bot) | Production LINE bot — Gemini chat, search, weather & quake alerts, scheduling | `FastAPI` `PostgreSQL` `Docker` |
+| 🥫 [**foodmider**](https://github.com/IMGMANISME/foodmider) | Barcode scan + expiry tracking to cut food waste | `React Native` `Expo` `Firebase` |
+| 🏠 [**llm-line-bot-local**](https://github.com/IMGMANISME/llm-line-bot-local) | Self-hostable LLM bot with a step-by-step setup guide | `Python` `LLM` |
+| 🎯 [**DeepX_G**](https://github.com/IMGMANISME/DeepX_G) | Custom object detection training pipeline | `PyTorch` `YOLOv8` |
 
 > 🔒 **Master's thesis** — automated chest CT analysis → structured reports (detection, segmentation, Lung-RADS rule engine, LoRA / RAG). 95.69% nodule sensitivity · Dice 0.8415. *Private repo.*
 
 ## 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=IMGMANISME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IMGMANISME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="https://streak-stats.demolab.com?user=IMGMANISME&theme=tokyonight&hide_border=true" />
 </p>
 
 <picture>
