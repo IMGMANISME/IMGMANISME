@@ -1,7 +1,7 @@
 <img src="assets/header.svg" width="100%" alt="Wayne Chen"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF4FD8&center=true&vCenter=true&width=640&lines=From+notebook+to+production;LLM+%2F+RAG+%C2%B7+Medical+Imaging+%C2%B7+LINE+Bots;Observable+systems.+Verifiable+output." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF4FD8&center=true&vCenter=true&width=640&lines=From+notebook+to+production;AI+Video+Editing+%C2%B7+LLM+%2F+RAG+%C2%B7+Medical+Imaging;Observable+systems.+Verifiable+output." alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -15,6 +15,10 @@
 <p align="center">
   M.S. in Computer Science, Feng Chia University (2026). I build AI systems that run reliably in production.<br/>
   逢甲大學資工碩士（2026）。把 AI 從 notebook 帶進真正能跑的系統。
+</p>
+
+<p align="center">
+  <sub>🔒 <b>Master's thesis</b> — automated chest CT analysis → structured reports · 95.69% nodule sensitivity · Dice 0.8415</sub>
 </p>
 
 <img src="assets/divider.svg" width="100%"/>
