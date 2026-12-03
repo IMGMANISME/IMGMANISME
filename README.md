@@ -52,19 +52,6 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
-## 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🤖 [**g-bot**](https://github.com/IMGMANISME/g-bot) | Production LINE bot — Gemini chat, search, weather & quake alerts, scheduling | `FastAPI` `PostgreSQL` `Docker` |
-| 🥫 [**foodmider**](https://github.com/IMGMANISME/foodmider) | Barcode scan + expiry tracking to cut food waste | `React Native` `Expo` `Firebase` |
-| 🏠 [**llm-line-bot-local**](https://github.com/IMGMANISME/llm-line-bot-local) | Self-hostable LLM bot with a step-by-step setup guide | `Python` `LLM` |
-| 🎯 [**DeepX_G**](https://github.com/IMGMANISME/DeepX_G) | Custom object detection training pipeline | `PyTorch` `YOLOv8` |
-
-> 🔒 **Master's thesis** — automated chest CT analysis → structured reports (detection, segmentation, Lung-RADS rule engine, LoRA / RAG). 95.69% nodule sensitivity · Dice 0.8415. *Private repo.*
-
-<img src="assets/divider.svg" width="100%"/>
-
 ## 📊 Stats
 
 <p align="center">
