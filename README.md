@@ -17,6 +17,29 @@
   逢甲大學資工碩士（2026）。把 AI 從 notebook 帶進真正能跑的系統。
 </p>
 
+## 🎬 Now Building — Clipen
+
+<p align="center">
+  <a href="https://github.com/IMGMANISME/clipen"><img src="https://raw.githubusercontent.com/IMGMANISME/clipen/main/.github/assets/logo.svg" width="56" alt="Clipen"/></a>
+</p>
+
+<p align="center">
+  <strong>Let AI do the cutting. You decide how it's cut.</strong><br/>
+  讓 AI 用 Claude Code 或 Codex 幫你剪影片，再用時間線上的審片注記修改。
+</p>
+
+<p align="center">
+  <a href="https://github.com/IMGMANISME/clipen"><img src="https://raw.githubusercontent.com/IMGMANISME/clipen/main/.github/assets/workbench.jpg" width="90%" alt="Clipen workbench"/></a>
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/@clipen/clipen-cli"><img src="https://img.shields.io/npm/v/@clipen/clipen-cli?style=for-the-badge&color=e9b44c&label=npm"/></a>
+  <a href="https://github.com/IMGMANISME/clipen"><img src="https://img.shields.io/github/stars/IMGMANISME/clipen?style=for-the-badge&color=1f2026&logo=github"/></a>
+  <img src="https://img.shields.io/badge/macOS-Apple%20silicon-1f2026?style=for-the-badge&logo=apple"/>
+</p>
+
+<p align="center"><code>npx @clipen/clipen-cli</code></p>
+
 ## ⚡ Tech Stack
 
 <p align="center">
