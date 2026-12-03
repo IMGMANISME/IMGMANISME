@@ -25,12 +25,6 @@ Outside of research, I build and operate real services: a containerized LINE bot
 
 **What I care about:** systems you can observe, output you can verify, and code the next engineer can actually read.
 
-### Currently
-
-- Completed my master's thesis on automated chest CT analysis and structured reporting
-- Building React Native and Flutter frontends for two cross-institutional healthcare projects
-- Learning cloud-native infrastructure — Kubernetes and GCP/AWS deployment
-
 ### Highlights
 
 - **U-Start Program** — Phase 1 funding recipient (nursing assessment platform with China Medical University)
@@ -48,12 +42,6 @@ Outside of research, I build and operate real services: a containerized LINE bot
 研究之外，我實際開發並營運服務：一個部署於雲端持續運行的容器化 LINE Bot 平台、醫療與社區專案的跨平台行動應用，以及全端網頁系統。日常以 **Claude Code 與 Codex 進行 spec-first 開發**——先定義規格與驗收條件，再交由 Agent 實作，最後逐項審查。
 
 **我在意的事**：系統要可觀測、輸出要可驗證、程式碼要讓下一個工程師讀得懂。
-
-### 目前進行中
-
-- 已完成碩士論文：胸腔 CT 自動化分析與結構化報告生成
-- 為兩個跨機構醫療專案開發 React Native 與 Flutter 前端
-- 學習雲原生基礎設施——Kubernetes 與 GCP / AWS 部署
 
 ### 主要成果
 
