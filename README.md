@@ -17,9 +17,9 @@
 
 ## About Me
 
-I'm an M.S. student in Computer Science at **Feng Chia University**, graduating in August 2026, and I work where **AI systems meet production software engineering**.
+I hold an M.S. in Computer Science from **Feng Chia University** (2026), and I work where **AI systems meet production software engineering**.
 
-I focus on the part most AI projects skip: getting a model out of the notebook and into something that runs reliably, produces verifiable output, and stays maintainable for someone other than its author. My master's research builds an end-to-end automated medical imaging pipeline — detection, segmentation, deterministic rule validation, and LLM/RAG report generation — where every stage is measured and every output is auditable.
+I focus on the part most AI projects skip: getting a model out of the notebook and into something that runs reliably, produces verifiable output, and stays maintainable for someone other than its author. My master's research built an end-to-end automated medical imaging pipeline — detection, segmentation, deterministic rule validation, and LLM/RAG report generation — where every stage is measured and every output is auditable.
 
 Outside of research, I build and operate real services: a containerized LINE bot platform running in production, cross-platform mobile apps for healthcare and community projects, and full-stack web systems. I use **Claude Code and Codex daily in a spec-first workflow** — write the spec and acceptance criteria first, delegate the implementation, then review everything that comes back.
 
@@ -27,7 +27,7 @@ Outside of research, I build and operate real services: a containerized LINE bot
 
 ### Currently
 
-- Finishing my master's thesis on automated chest CT analysis and structured reporting
+- Completed my master's thesis on automated chest CT analysis and structured reporting
 - Building React Native and Flutter frontends for two cross-institutional healthcare projects
 - Learning cloud-native infrastructure — Kubernetes and GCP/AWS deployment
 
@@ -41,7 +41,7 @@ Outside of research, I build and operate real services: a containerized LINE bot
 
 ## 關於我
 
-逢甲大學資訊工程研究所碩士生（預計 2026 年 8 月畢業），專注於 **AI 系統與生產級軟體工程的交會處**。
+逢甲大學資訊工程研究所碩士（2026 年畢業），專注於 **AI 系統與生產級軟體工程的交會處**。
 
 我關注的是多數 AI 專案略過的那一段：如何把模型從 notebook 帶到真正能穩定運行、輸出可驗證、且能被作者以外的人維護的系統。碩士研究建置了一套端對端的醫學影像自動化流程——偵測、分割、確定性規則驗證，到 LLM / RAG 報告生成——每個階段都有量化指標，每項輸出都可稽核。
 
@@ -51,7 +51,7 @@ Outside of research, I build and operate real services: a containerized LINE bot
 
 ### 目前進行中
 
-- 完成碩士論文：胸腔 CT 自動化分析與結構化報告生成
+- 已完成碩士論文：胸腔 CT 自動化分析與結構化報告生成
 - 為兩個跨機構醫療專案開發 React Native 與 Flutter 前端
 - 學習雲原生基礎設施——Kubernetes 與 GCP / AWS 部署
 
@@ -187,10 +187,6 @@ A mobile app that cuts household food waste through barcode scanning and expirat
 ---
 
 ## Get in Touch　聯絡方式
-
-I'm open to software engineering roles in **AI/ML, backend, and full-stack development**, available to start in **September 2026**.
-
-歡迎洽談 **AI / 機器學習、後端、全端開發** 相關軟體工程職缺，可於 **2026 年 9 月**起到職。
 
 **wayne20020620@gmail.com**
 
