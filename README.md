@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B3550,100:D97757&height=220&section=header&text=Wayne%20Chen&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Automation%20%C2%B7%20Full-Stack%20%C2%B7%20Mobile&descSize=20&descAlignY=58" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="Wayne Chen"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D97757&center=true&vCenter=true&width=560&lines=Getting+AI+out+of+the+notebook+and+into+production;LLM+%2F+RAG+%C2%B7+Medical+Imaging+%C2%B7+LINE+Bots;Observable+systems.+Verifiable+output." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF4FD8&center=true&vCenter=true&width=560&lines=Getting+AI+out+of+the+notebook+and+into+production;LLM+%2F+RAG+%C2%B7+Medical+Imaging+%C2%B7+LINE+Bots;Observable+systems.+Verifiable+output." alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -16,6 +16,8 @@
   M.S. in Computer Science, Feng Chia University (2026). I build AI systems that run reliably in production.<br/>
   逢甲大學資工碩士（2026）。把 AI 從 notebook 帶進真正能跑的系統。
 </p>
+
+<img src="assets/divider.svg" width="100%"/>
 
 ## 🎬 Now Building — Clipen
 
@@ -40,11 +42,15 @@
 
 <p align="center"><code>npx @clipen/clipen-cli</code></p>
 
+<img src="assets/divider.svg" width="100%"/>
+
 ## ⚡ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,ts,java,dart,swift,pytorch,fastapi,spring,postgres,firebase,react,flutter,angular,docker,linux,git,cloudflare&perline=9" />
 </p>
+
+<img src="assets/divider.svg" width="100%"/>
 
 ## 🚀 Featured Projects
 
@@ -57,10 +63,16 @@
 
 > 🔒 **Master's thesis** — automated chest CT analysis → structured reports (detection, segmentation, Lung-RADS rule engine, LoRA / RAG). 95.69% nodule sensitivity · Dice 0.8415. *Private repo.*
 
+<img src="assets/divider.svg" width="100%"/>
+
 ## 📊 Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=IMGMANISME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=IMGMANISME&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
 </p>
 
 <picture>
@@ -68,4 +80,4 @@
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/IMGMANISME/IMGMANISME/output/github-snake.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:1B3550&height=120&section=footer" width="100%"/>
+<img src="assets/divider.svg" width="100%"/>
